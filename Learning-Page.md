@@ -1,3 +1,17 @@
+# Table of Contents
+1. [How to do great? ](#How-do-I-be-awesome-and-happy?)
+2. [How do I get there ](##How-do-I-get-there)
+
+
+<div align="left">
+      <a href="https://www.youtube.com/watch?v=YWEg1LHReag">
+         <img src="https://img.youtube.com/vi/ YWEg1LHReag/0.jpg" style="width:100%;">
+      </a>
+</div>
+
+
+
+
 # How do I be awesome and happy?
 
 ## How do I get there
