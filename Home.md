@@ -4,7 +4,7 @@
 
 This is my recipe
 
-	```
+```
 {
   "firstName": "John",
   "lastName": "Smith",
